@@ -1,45 +1,25 @@
 # Opdracht blok 3 HBO-ICT SE
 
-## Hoe is deze repository ingericht
-- Story-board. Via het menu links (Plan > Issues) vind je alle user stories.
-- Broncode in de map `src` (Repository) voor een client- en server applicatie.
-- Documentatie in de map `docs` (Repository). Hier houden jullie gezamenlijk documentatie bij voor dit project.
+## Context
+This project is a text-based adventure game developed as a group project.
+In a text-based adventure, the player is given a mission that must be completed by solving small puzzles. The game is played entirely through a text-based interface, where the player interacts with the game world by reading descriptions and making choices. The game consists of multiple interconnected rooms. Each room contains objects, items, and characters with which the player can interact. These interactions can provide information or items that are required to solve puzzles and unlock new areas. Progressing to another room is only possible when specific conditions are met.
 
-## Project voor de eerste keer opstarten
-1. Installeer Visual Studio Code, deze kun je downloaden via https://code.visualstudio.com/.
+## my contribution
+- Designing and implementing interactive rooms such as the Kitchen and Storage areas
+- Creating pixel-art based environments for different rooms
+- Implementing item interactions, including:
+  - Storage box
+  - Cabinet
+  - Keycard
+  - Wire cutter
+  - Glue
+  - Key
+  - Knife
+  - Sugar
+- Enabling interactions with NPCs, such as the cook character in the Kitchen
+- Implementing navigation between rooms using directional controls
+- Adding action-based interactions (open actions, object selection via clicking)
+- Ensuring room functionality followed predefined flowcharts and game logic
+- Improving usability by refining UI elements such as the title screen
+- Working according to an agile workflow using sprints, epics, priorities, and user stories
 
-2. Installeer de volgende plugins voor Visual Studio Code. Dit kan via de browser, of vanuit Visual Studio Code zelf in de `Extensions` sectie van de linker menubalk:
-    - ESLint: https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint
-    - EditorConfig: https://marketplace.visualstudio.com/items?itemName=editorconfig.editorconfig
-    - lit-plugin: https://marketplace.visualstudio.com/items?itemName=runem.lit-plugin
-
-3. Installeer NodeJS, deze kun je voor jouw systeem downloaden via https://nodejs.org/en/download/prebuilt-installer. 
-   - **Let op!** Installeer versie `20.x.x`!
-
-4. Installeer Git, voor uitleg zie de [HBO-ICT Knowledgebase](https://knowledgebase.hbo-ict-hva.nl/1_beroepstaken/software/manage_and_control/git/installeren/git_installeren/#git-installeren).
-
-5. Configureer Git, voor uitleg zie de [HBO-ICT Knowledgebase](https://knowledgebase.hbo-ict-hva.nl/1_beroepstaken/software/manage_and_control/git/installeren/git_installeren/#git-configureren).
-
-6. Maak een SSH key aan en koppel deze aan GitLab, voor uitleg zie de [HBO-ICT Knowledgebase](https://knowledgebase.hbo-ict-hva.nl/1_beroepstaken/software/manage_and_control/git/installeren/git_installeren/#git-koppelen-aan-gitlab).
-
-7. Clone dit project met Git naar je computer, dit kan je via de terminal doen met een `git clone` commando, vanuit Visual Studio Code zelf of met een visueel programma als Fork (https://git-fork.com/).
-
-8. Open na het clonen de map in Visual Studio Code met `File > Open Folder...`.
-
-9. Ga in de menubalk naar `View > Open View...` en zoek naar "NPM". Als je nu in de `Explorer` sectie van de linker menubalk op de `package.json` klikt, krijg je een extra paneel erbij met de naam "NPM Scripts". 
-
-10. In het "NPM Scripts"-paneel, klik met rechts op `package.json` en klik op `Run Install`, of voer handmatig `npm install` in een terminal uit.
-
-11. Start de server applicatie. Klik nu op de pijl achter `dev` onder `src\api\package.json`, of voer handmatig `npm run dev` vanuit de juiste map in een termimal uit.
-    - Via de build tool [esbuild](https://esbuild.github.io/) wordt er een lokale server opgestart. Als je de URL uit de terminal (als het goed is: http://127.0.0.1:3001) in de browser opent, zie je de tekst "Welcome to the API!". Wijzigingen die je maakt in de code worden nu realtime (direct) herladen!
-
-12. Start de client applicatie. Klik nu op de pijl achter `dev` onder `src\web\package.json`, of voer handmatig `npm run dev` vanuit de juiste map in een termimal uit.
-    - Via de build tool [Vite](https://vitejs.dev/) wordt er een lokale server opgestart. Als je de URL uit de terminal (als het goed is: http://127.0.0.1:3000) in de browser opent, zie je de standaard implementatie van een spel op basis van de *LucaStars Game Engine&trade;*. Wijzigingen die je maakt in de code worden nu realtime (direct) herladen!
-
-## Projectbeschrijving en studiemateriaal
-
-Alle benodigde informatie is te vinden op de [HBO-ICT Knowledgebase](https://knowledgebase.hbo-ict-hva.nl/3_onderwijs/se/opdracht3/).
-
-## Studiehandleiding
-
-In de Studiehandleiding op de DLO staat beschreven welke competenties je gaat ontwikkelen en wat de leeruitkomsten zijn voor dit blok.
